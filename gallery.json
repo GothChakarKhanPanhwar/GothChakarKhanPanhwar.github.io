@@ -1,0 +1,50 @@
+[
+  {
+    "id": "village-001",
+    "image": "assets/gallery/village-001.jpg",
+    "title": "Golden Hour Over Goth Chakar Khan Panhwar",
+    "description": "Wide evening light across village lanes, green fields, and palm-lined homesteads in District Badin, Sindh.",
+    "category": "Village Views",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "hospital-001",
+    "image": "assets/gallery/hospital-001.jpg",
+    "title": "Village Hospital Building — Completed, Awaiting Operations",
+    "description": "The fully constructed hospital building located at 24.4903434, 69.0636893, awaiting doctors, medical staff, equipment, and essential medicines.",
+    "category": "Village Hospital",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "school-001",
+    "image": "assets/gallery/school-001.jpg",
+    "title": "Government Boys Lower Secondary School Chakar Khan Panhwer",
+    "description": "Official village school (SEMIS Code: 401010804), UC Chakar Khan Panhwar, near PO Kadhan, District Badin.",
+    "category": "School",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "mosque-001",
+    "image": "assets/gallery/mosque-001.jpg",
+    "title": "Goth Chakar Khan Panhwar Masjid",
+    "description": "A serene place of prayer and gathering for the Panhwar community at coordinates 24.4910742, 69.0632280.",
+    "category": "Mosque",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "landscape-001",
+    "image": "assets/gallery/landscape-001.jpg",
+    "title": "Morning Fields and Canal Pathways",
+    "description": "Peaceful sunrise over agricultural land and calm irrigation channels surrounding our village in District Badin.",
+    "category": "Nature and Landscapes",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "culture-001",
+    "image": "assets/gallery/culture-001.jpg",
+    "title": "Sindhi Hospitality and Cultural Heritage",
+    "description": "A sunlit courtyard featuring traditional Sindhi Ajrak and handwoven rilli textiles symbolizing warmth and welcome.",
+    "category": "Cultural Activities",
+    "date": "2026-12-19"
+  }
+]
