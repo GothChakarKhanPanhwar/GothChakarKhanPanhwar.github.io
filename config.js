@@ -7,8 +7,8 @@
 // 4. Paste them below
 // 5. NEVER put the service_role key here (it is secret)
 
-const SUPABASE_URL = 'YOUR_SUPABASE_PROJECT_URL';          // e.g. https://xxxxx.supabase.co
-const SUPABASE_ANON_KEY = 'YOUR_SUPABASE_ANON_KEY';       // public anon key only
+const SUPABASE_URL = 'https://ngopzyygimpavbigmvfs.supabase.co';          // e.g. https://xxxxx.supabase.co
+const SUPABASE_ANON_KEY = 'sb_publishable_qaYM-c5AlmlDU1Ce7BLL8g_swe3G-Te';       // public anon key only
 
 // Initialize Supabase client (only if configured)
 let supabase = null;
