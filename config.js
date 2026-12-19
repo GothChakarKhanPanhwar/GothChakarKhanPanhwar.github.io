@@ -13,8 +13,8 @@ const SUPABASE_ANON_KEY = 'sb_publishable_qaYM-c5AlmlDU1Ce7BLL8g_swe3G-Te';     
 // Initialize Supabase client (only if configured)
 let supabase = null;
 
-if (SUPABASE_URL !== 'YOUR_SUPABASE_PROJECT_URL' && SUPABASE_ANON_KEY !== 'YOUR_SUPABASE_ANON_KEY') {
-  supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+if (SUPABASE_URL !== 'https://ngopzyygimpavbigmvfs.supabase.co' && sb_publishable_qaYM-c5AlmlDU1Ce7BLL8g_swe3G-Te !== 'YOUR_SUPABASE_ANON_KEY') {
+  supabase = window.supabase.createClient(https://ngopzyygimpavbigmvfs.supabase.co, sb_publishable_qaYM-c5AlmlDU1Ce7BLL8g_swe3G-Te);
 } else {
   console.warn('Supabase is not configured. Gallery, reactions and comments will show demo mode.');
 }
